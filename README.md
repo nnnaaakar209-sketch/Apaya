@@ -8,10 +8,11 @@ The goal of Apaya is to ...
 
 ## Installation
 
-You can install the development version of Apaya like so:
+You can install the development version of Apaya from [GitHub](https://github.com/) with:
 
 ``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+# install.packages("pak")
+pak::pak("KARLINA-059/Apaya")
 ```
 
 ## Example
